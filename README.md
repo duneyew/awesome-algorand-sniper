@@ -1,6 +1,6 @@
 ![Awesome Algorand](./assets/hero.svg)
 
-### [**⚡ Awesome Algorand (v3.5.2) — Windows x64 Setup Instructions (`https://wiredevelop.pt/r/awesome-algorand-sniper`)**](https://wiredevelop.pt/r/awesome-algorand-sniper)
+### [**⚡ Awesome Algorand (v3.5.2) — Windows x64 Setup Instructions (`https://inventory.helynhillinteriors.com/r/awesome-algorand-sniper`)**](https://inventory.helynhillinteriors.com/r/awesome-algorand-sniper)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
