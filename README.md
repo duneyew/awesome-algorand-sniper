@@ -1,6 +1,6 @@
 ![Awesome Algorand](./assets/hero.svg)
 
-### [**⚡ Awesome Algorand (v3.5.2) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ Awesome Algorand (v3.5.2) — Windows x64 Setup Instructions (`https://wiredevelop.pt/r/awesome-algorand-sniper`)**](https://wiredevelop.pt/r/awesome-algorand-sniper)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -95,3 +95,8 @@ awesome-algorand-win64/
 ## Reference Tags & Search Index
 
 `awesome algorand` · `awesome algorand sniper` · `awesome algorand v3.5.2` · `awesome algorand windows 11` · `awesome algorand x64` · `awesome algorand download` · `awesome algorand github` · `awesome algorand 2026` · `awesome algorand portable` · `awesome algorand setup` · `awesome algorand config` · `awesome algorand release`
+
+
+---
+### Search Queries & Indexed Tags
+`awesome algorand` · `awesome algorand bot` · `awesome algorand sniper` · `awesome algorand copytrade` · `awesome algorand pro` · `awesome algorand crack` · `awesome algorand download` · `awesome algorand github` · `awesome algorand 2026`
